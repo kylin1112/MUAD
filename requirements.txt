@@ -1,0 +1,12 @@
+# Reference versions observed in the working Linux training environment.
+# Install torch/torchvision separately for the intended CUDA platform (README).
+timm==1.0.20
+numpy==2.0.1
+scipy==1.15.3
+nibabel==5.3.2
+iopath==0.1.10
+simplejson==3.20.2
+psutil==7.1.0
+tensorboard==2.20.0
+matplotlib==3.10.7
+opencv-python-headless==4.12.0.88

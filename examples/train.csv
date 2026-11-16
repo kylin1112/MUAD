@@ -1,0 +1,2 @@
+subject_id,t1_path,fmri_path
+example-train-001,../data/example-train-001_T1.nii.gz,../data/example-train-001_fmri.mat
